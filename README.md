@@ -1,6 +1,6 @@
 # First PR Practice
 
-A tiny project for practicing the GitHub pull requst workflow.
+A tiny project for practicing the GitHub pull request workflow.
 
 ## What this is
 
